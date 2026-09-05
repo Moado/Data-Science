@@ -261,6 +261,7 @@ We are more than 3,190 data scientists and data geeks in our community.
 ## Newsletters
 
 - [AI Digest](https://aidigest.net/). A weekly newsletter to keep up to date with AI, machine learning, and data science. [Archive](https://aidigest.net/digests).
+- [AI Weekly](https://aiweekly.co/). Discover what AI experts are reading and sharing right now. [Archive](https://aiweekly.co/issues).
 
 ## Podcasts
 
